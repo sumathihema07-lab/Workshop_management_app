@@ -1,0 +1,136 @@
+.appShell {
+  min-height: 100vh;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid rgba(219, 227, 239, 0.8);
+  background: rgba(248, 250, 252, 0.86);
+  backdrop-filter: blur(18px);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.brandMark {
+  display: grid;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--color-primary);
+  color: white;
+  font-weight: 800;
+  letter-spacing: 0;
+  box-shadow: var(--shadow-card);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  line-height: 1.15;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+}
+
+.main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+.registrationGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 24px;
+  align-items: start;
+}
+
+.statsPanel {
+  position: sticky;
+  top: 104px;
+  padding: 24px;
+  border: 1px solid rgba(219, 227, 239, 0.9);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.kicker {
+  margin: 0 0 8px;
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.statsPanel > strong {
+  display: block;
+  color: var(--color-primary);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.statsPanel > span {
+  display: block;
+  margin-top: 8px;
+  color: var(--color-muted);
+}
+
+.statList {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.statList div {
+  padding: 14px;
+  border-radius: 10px;
+  background: #f1f5ff;
+}
+
+.statList b,
+.statList span {
+  display: block;
+}
+
+.statList b {
+  font-size: 1.45rem;
+}
+
+.statList span {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.listSection {
+  margin-top: 32px;
+  scroll-margin-top: 96px;
+}
+
+@media (max-width: 767px) {
+  .headerInner {
+    align-items: flex-start;
+  }
+
+  .registrationGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsPanel {
+    position: static;
+  }
+}

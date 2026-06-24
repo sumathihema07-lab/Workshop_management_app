@@ -1,0 +1,120 @@
+.card {
+  display: grid;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid rgba(219, 227, 239, 0.9);
+  border-radius: var(--radius-card);
+  background: white;
+  box-shadow: var(--shadow-card);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardHeader h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.cardHeader p {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  color: var(--color-muted);
+}
+
+.cardHeader span {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border-radius: 9999px;
+  background: #ecfdf5;
+  color: #047857;
+  font-weight: 800;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+}
+
+.detailGrid div {
+  min-width: 0;
+}
+
+.detailGrid dt {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.detailGrid dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.fullRow {
+  grid-column: 1 / -1;
+}
+
+.removeButton,
+.confirmRow button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 9999px;
+  font-weight: 800;
+  transition: transform 200ms ease;
+}
+
+.removeButton {
+  justify-self: start;
+  padding: 0 18px;
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.removeButton:hover,
+.confirmRow button:hover {
+  transform: scale(1.02);
+}
+
+.confirmRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #fff7ed;
+}
+
+.confirmRow span {
+  font-weight: 800;
+}
+
+.confirmRow button {
+  padding: 0 14px;
+}
+
+.confirmRow button:first-of-type {
+  background: #be123c;
+  color: white;
+}
+
+.confirmRow button:last-of-type {
+  background: white;
+  color: var(--color-primary);
+}
+
+@media (max-width: 520px) {
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+}

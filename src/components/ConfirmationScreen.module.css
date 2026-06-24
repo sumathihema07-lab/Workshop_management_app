@@ -1,0 +1,130 @@
+.confirmation {
+  display: grid;
+  min-height: calc(100vh - 132px);
+  place-items: center;
+  gap: 18px;
+  padding: 34px 24px;
+  border-radius: var(--radius-card);
+  background: linear-gradient(180deg, white 0%, #f1f5ff 100%);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  outline: none;
+}
+
+.checkmark {
+  width: 112px;
+  height: 112px;
+}
+
+.checkmark svg {
+  width: 100%;
+  height: 100%;
+}
+
+.checkmark circle {
+  fill: rgba(16, 185, 129, 0.12);
+  stroke: var(--color-success);
+  stroke-width: 3;
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  animation: draw 650ms ease forwards;
+}
+
+.checkmark path {
+  fill: none;
+  stroke: var(--color-success);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 42;
+  stroke-dashoffset: 42;
+  animation: draw 420ms 520ms ease forwards;
+}
+
+.confirmation h2 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 3.2rem);
+}
+
+.lede {
+  margin: -8px 0 0;
+  color: var(--color-muted);
+}
+
+.summaryCard {
+  display: grid;
+  width: min(100%, 620px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 20px;
+  border-radius: var(--radius-card);
+  background: white;
+  box-shadow: var(--shadow-card);
+  text-align: left;
+}
+
+.summaryCard div {
+  min-width: 0;
+}
+
+.summaryCard dt {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.summaryCard dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  font-weight: 800;
+}
+
+.fullRow {
+  grid-column: 1 / -1;
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.actionRow button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 9999px;
+  padding: 0 20px;
+  font-weight: 800;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.actionRow button:first-child {
+  background: var(--color-accent);
+  color: white;
+}
+
+.actionRow button:last-child {
+  background: var(--color-primary);
+  color: white;
+}
+
+.actionRow button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 24px rgba(15, 30, 69, 0.18);
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .summaryCard {
+    grid-template-columns: 1fr;
+  }
+}

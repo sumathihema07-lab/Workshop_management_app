@@ -1,0 +1,40 @@
+.filterBar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  gap: 14px;
+}
+
+.filterBar label {
+  display: grid;
+  gap: 8px;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.filterBar span {
+  font-size: 0.88rem;
+}
+
+.filterBar input,
+.filterBar select {
+  min-height: 48px;
+  border: 2px solid var(--color-border);
+  border-radius: 12px;
+  background: white;
+  color: var(--color-primary);
+  outline: none;
+  padding: 10px 14px;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.filterBar input:focus,
+.filterBar select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.14);
+}
+
+@media (max-width: 640px) {
+  .filterBar {
+    grid-template-columns: 1fr;
+  }
+}
